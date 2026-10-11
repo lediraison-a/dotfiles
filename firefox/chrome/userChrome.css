@@ -1,0 +1,77 @@
+/* userChrome.css : barre du haut de Firefox transparente, couleurs GitHub Dark.
+   Les valeurs rgba reprennent la palette GithubDark de Noctalia :
+   fond      #0d1117 = rgb(13, 17, 23)
+   surface   #161b22 = rgb(22, 27, 34)
+   hover     #21262d = rgb(33, 38, 45)
+   bordure   #30363d
+   texte     #e6edf3
+   accent    #58a6ff
+   Ajuste le dernier chiffre de chaque rgba (0 = transparent, 1 = opaque). */
+
+/* La fenetre elle-meme doit etre transparente pour que l'alpha des barres soit visible */
+#main-window,
+#tabbrowser-tabpanels,
+body {
+  background: transparent !important;
+}
+
+/* Zone du haut : titre, onglets, barre d'outils */
+#navigator-toolbox,
+#titlebar,
+#TabsToolbar,
+#nav-bar,
+#PersonalToolbar {
+  background: rgba(13, 17, 23, 0.55) !important;
+  border-color: #30363d !important;
+  color: #e6edf3 !important;
+}
+
+/* Pas de ligne de separation entre les barres */
+#navigator-toolbox {
+  border-bottom: 1px solid #30363d !important;
+}
+
+/* Champ d'adresse */
+#urlbar-background {
+  background: rgba(22, 27, 34, 0.75) !important;
+  border: 1px solid #30363d !important;
+}
+
+#urlbar[focused] > #urlbar-background {
+  border-color: #58a6ff !important;
+}
+
+#urlbar,
+#urlbar-input {
+  color: #e6edf3 !important;
+}
+
+/* Onglets : l'onglet actif est plus visible */
+.tab-background {
+  background: transparent !important;
+}
+
+.tab-background[selected] {
+  background: rgba(33, 38, 45, 0.75) !important;
+  border: 1px solid #30363d !important;
+}
+
+.tabbrowser-tab:hover:not([selected]) .tab-background {
+  background: rgba(33, 38, 45, 0.5) !important;
+}
+
+.tab-label {
+  color: #e6edf3 !important;
+}
+
+#navigator-toolbox:-moz-window-inactive,
+#titlebar:-moz-window-inactive,
+#TabsToolbar:-moz-window-inactive,
+#toolbar-menubar:-moz-window-inactive,
+#nav-bar:-moz-window-inactive,
+.tab-label:-moz-window-inactive,
+.tab-secondary-label:-moz-window-inactive,
+.tab-icon-image:-moz-window-inactive,
+.titlebar-button:-moz-window-inactive > .toolbarbutton-icon {
+  opacity: 1 !important;
+}

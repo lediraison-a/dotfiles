@@ -1,0 +1,400 @@
+[bar.default]
+background_opacity = 0.0
+capsule = true
+capsule_border = "outline"
+capsule_border_width = 0.5
+capsule_fill = "surface"
+capsule_opacity = 0.74999998323619366
+capsule_padding = 10.0
+capsule_radius = 10.0
+capsule_thickness = 1
+center = []
+end = [
+    "group:g4",
+    "tray",
+    "group:g3",
+    "group:g5",
+    "group:g2",
+    "ic_shot",
+    "ic_clip",
+    "ic_notif",
+    "notifications",
+    "group:g1"
+]
+margin_edge = 18
+margin_ends = 18
+padding = 0
+position = "top"
+start = [ "ic_home", "ic_launch", "workspaces" ]
+widget_spacing = 8
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border = "secondary"
+    border_width = 0.5
+    enabled = true
+    fill = "surface"
+    id = "g1"
+    members = [ "ic", "clock", "date" ]
+    opacity = 0.75
+    padding = 10.0
+    radius = 10.0
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border = "secondary"
+    border_width = 0.5
+    enabled = true
+    fill = "surface"
+    id = "g2"
+    members = [ "ic_comp", "temp", "cpu", "ram" ]
+    opacity = 0.75
+    padding = 10.0
+    radius = 10.0
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border = "secondary"
+    border_width = 0.5
+    enabled = true
+    fill = "surface"
+    id = "g3"
+    members = [ "ic_net", "network", "bluetooth", "network_rx", "network_tx" ]
+    opacity = 0.75
+    padding = 10.0
+    radius = 10.0
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border = "outline"
+    border_width = 0.5
+    enabled = true
+    fill = "surface"
+    id = "g4"
+    members = [ "icon_music", "media" ]
+    opacity = 0.75
+    padding = 10.0
+    radius = 10.0
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border = "outline"
+    border_width = 0.5
+    enabled = true
+    fill = "surface"
+    id = "g5"
+    members = [ "ic_sound", "volume" ]
+    opacity = 0.75
+    padding = 10.0
+    radius = 10.0
+
+[battery.device."/org/freedesktop/UPower/devices/mouse_hidpp_battery_0"]
+warning_threshold = 10
+
+[calendar]
+
+[control_center]
+hidden_tabs = [ "power", "weather", "screen-time" ]
+sidebar = "full"
+sidebar_section = "full"
+
+    [control_center.calendar]
+    show_events_card = false
+
+    [[control_center.shortcuts]]
+    type = "wifi"
+
+    [[control_center.shortcuts]]
+    type = "bluetooth"
+
+[desktop_widgets]
+schema_version = 2
+widget_order = [ "desktop-widget-0000000000000001" ]
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000001]
+    box_height = 192.0
+    box_width = 448.0
+    cx = 2304.0
+    cy = 160.0
+    output = "DP-2"
+    placement_height = 1440.0
+    placement_width = 2560.0
+    rotation = 0.0
+    type = "clock"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
+        background = false
+        clock_style = "digital"
+        color = "on_primary"
+        shadow = false
+
+[dock]
+background_opacity = 0.75
+cross_axis_padding = 4
+enabled = false
+icon_size = 32
+item_spacing = 2
+launcher_position = "start"
+magnification_scale = 1.25
+main_axis_padding = 4
+margin_edge = 18
+radius = 10.0
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@DP-3", "lockscreen-login-box@DP-2" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 1280.0
+    cy = 1258.0
+    output = "DP-2"
+    placement_height = 1440.0
+    placement_width = 2560.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
+        background_color = "surface_variant"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-3"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 1280.0
+    cy = 1258.0
+    output = "DP-3"
+    placement_height = 1440.0
+    placement_width = 2560.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-3".settings]
+        background_color = "surface_variant"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_variant"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[notification]
+background_opacity = 0.74999998323619366
+layer = "overlay"
+offset_x = 8
+position = "bottom_right"
+
+[shell]
+font_family = "Noto Sans"
+lang = "en"
+password_style = "random"
+settings_expand_all_groups = true
+settings_window_translucent = true
+
+    [shell.launcher]
+    categories = false
+    compact = true
+    show_app_actions = true
+
+    [shell.panel]
+    clipboard_position = "auto"
+    control_center_placement = "floating"
+    floating_offset = 8
+    list_item_background = true
+    open_near_click_clipboard = true
+    open_near_click_control_center = true
+    transparency_mode = "glass"
+    wallpaper_placement = "floating"
+
+    [shell.screenshot]
+    annotate = true
+    close_on_copy = false
+    close_on_save = false
+    confirm_region = true
+    show_cursor = true
+    skip_annotate_on_copy_save = true
+
+[theme]
+builtin = "Noctalia"
+community_palette = "Oxocarbon"
+custom_palette = "GithubDark"
+mode = "dark"
+source = "custom"
+wallpaper_scheme = "m3-rainbow"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "gtk3", "gtk4", "qt" ]
+    community_ids = [ "pywalfox", "libreoffice", "prismlauncher", "steam", "obs" ]
+
+[wallpaper.default]
+path = "/home/alban/Images/wallpapers/surreal-underwater-3840x2160-26042.jpg"
+
+[wallpaper.last]
+path = "/home/alban/Images/wallpapers/surreal-underwater-3840x2160-26042.jpg"
+
+[wallpaper.monitors.DP-2]
+path = "/home/alban/Images/wallpapers/surreal-underwater-3840x2160-26042.jpg"
+
+[wallpaper.monitors.DP-3]
+path = "/home/alban/Images/wallpapers/surreal-underwater-3840x2160-26042.jpg"
+
+[wallpaper.monitors.HDMI-A-1]
+path = "/home/alban/Images/wallpapers/surreal-underwater-3840x2160-26042.jpg"
+
+[weather]
+enabled = false
+
+[widget.audio_visualizer]
+bands = 19
+color_1 = "tertiary"
+mirrored = false
+width = 94
+
+[widget.battery]
+enabled = false
+
+[widget.brightness]
+enabled = false
+
+[widget.control-center]
+glyph = "meteor-filled"
+
+[widget.ic]
+text = "📆"
+type = "text"
+
+[widget.ic_clip]
+text = "📜"
+type = "text"
+
+    [widget.ic_clip.actions]
+    left = "panel-toggle clipboard"
+
+[widget.ic_comp]
+text = "💥"
+type = "text"
+
+[widget.ic_home]
+text = "🚀"
+type = "text"
+
+    [widget.ic_home.actions]
+    left = "panel-toggle control-center"
+
+[widget.ic_launch]
+text = "🔍"
+type = "text"
+
+    [widget.ic_launch.actions]
+    left = "panel-toggle launcher"
+
+[widget.ic_net]
+text = "🌍"
+type = "text"
+
+[widget.ic_notif]
+enabled = false
+text = "🔔"
+type = "text"
+
+    [widget.ic_notif.actions]
+    left = "panel-toggle notifications"
+
+[widget.ic_shot]
+text = "📸"
+type = "text"
+
+    [widget.ic_shot.actions]
+    left = "screenshot-region"
+
+[widget.ic_sound]
+text = "📢"
+type = "text"
+
+[widget.icon_music]
+text = "🎷"
+type = "text"
+
+[widget.network_rx]
+enabled = false
+
+[widget.network_tx]
+enabled = false
+
+[widget.session]
+enabled = false
+
+[widget.wallpaper]
+enabled = false
+
+[widget.workspaces]
+active_pill_size = 2.2000000000000002
+font_scale = 1.2
+inactive_pill_size = 1.0
+label_source = "name"
+max_label_chars = 1
+pill_scale = 1.0
+style = "minimal"

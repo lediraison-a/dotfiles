@@ -1,0 +1,8 @@
+/* userContent.css : fond des pages web semi-transparent, couleur GitHub Dark.
+   Couleur de base : #0d1117 = rgb(13, 17, 23).
+   Ajuste le dernier chiffre du rgba (0 = transparent, 1 = opaque). */
+
+html:root,
+body {
+  background-color: rgba(13, 17, 23, 0.7) !important;
+}

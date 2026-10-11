@@ -1,0 +1,61 @@
+@define-color dot_bg rgb(13, 17, 23);
+@define-color dot_surface rgb(22, 27, 34);
+@define-color dot_hover rgb(33, 38, 45);
+
+:root {
+  --window-bg-color: alpha(@dot_bg, 0.75);
+  --view-bg-color: alpha(@dot_bg, 0);
+  --headerbar-bg-color: alpha(@dot_surface, 0.75);
+  --sidebar-bg-color: alpha(@dot_surface, 0.75);
+  --card-bg-color: alpha(@dot_surface, 0.6);
+  --popover-bg-color: alpha(@dot_surface, 0.5);
+  --dialog-bg-color: alpha(@dot_surface, 0.5);
+}
+
+window.background {
+  background-color: alpha(@dot_bg, 0.75);
+}
+
+menu,
+.popup menu {
+  background-color: alpha(@dot_bg, 0.3);
+}
+
+menuitem:hover {
+  background-color: alpha(@dot_hover, 0.7);
+}
+
+headerbar {
+  background-color: transparent;
+  background-image: none;
+}
+
+menubar,
+menubar:backdrop,
+toolbar,
+toolbar:backdrop,
+actionbar,
+actionbar > revealer > box,
+.top-bar,
+placessidebar,
+placessidebar.sidebar,
+notebook > header,
+notebook > header:backdrop,
+notebook > header > tabs,
+notebook > header > tabs > tab {
+  background-color: transparent;
+  background-image: none;
+}
+
+actionbar,
+actionbar > revealer > box,
+.top-bar,
+notebook > header,
+notebook > header:backdrop,
+notebook > header > tabs {
+  box-shadow: none;
+}
+
+notebook > header > tabs > tab:checked {
+  background-color: alpha(@dot_hover, 0.5);
+}
