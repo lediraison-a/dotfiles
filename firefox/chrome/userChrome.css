@@ -32,13 +32,41 @@ body {
 }
 
 /* Champ d'adresse */
-#urlbar-background {
-  background: rgba(22, 27, 34, 0.75) !important;
+.urlbar-background,
+.urlbarView-background {
   border: 1px solid #30363d !important;
 }
 
-#urlbar[focused] > #urlbar-background {
+.urlbar[popover-open] > .urlbar-background,
+.urlbarView-background {
+  background-color: rgba(22, 27, 34, 0.75) !important;
+  backdrop-filter: blur(14px) !important;
+}
+
+.urlbar[focused]:not([popover-open]) > .urlbar-background {
   border-color: #58a6ff !important;
+}
+
+/* Popups : menu burger, menus contextuels, panneaux */
+panel,
+menupopup {
+  --panel-background-color: rgba(13, 17, 23, 0.75) !important;
+  --panel-border-color: #30363d !important;
+  --panel-text-color: #e6edf3 !important;
+  --panel-border-radius: 8px !important;
+  --panel-menuitem-border-radius: 8px !important;
+}
+
+panel::part(content),
+menupopup::part(content) {
+  background: rgba(13, 17, 23, 0.75) !important;
+}
+
+panelmultiview,
+panelview,
+.panel-viewcontainer,
+.panel-viewstack {
+  background: transparent !important;
 }
 
 #urlbar,
@@ -74,4 +102,12 @@ body {
 .tab-icon-image:-moz-window-inactive,
 .titlebar-button:-moz-window-inactive > .toolbarbutton-icon {
   opacity: 1 !important;
+}
+
+/* Arrondis d'avant Nova (browser.nova.enabled est verrouille a true depuis Firefox 162) */
+:root {
+  --tab-border-radius: 8px !important;
+  --toolbarbutton-border-radius: 8px !important;
+  --urlbar-border-radius: 8px !important;
+  --urlbarview-border-radius: 8px !important;
 }
