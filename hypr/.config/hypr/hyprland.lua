@@ -55,8 +55,8 @@ local browser     = "firefox"
 -- Or execute your favorite apps at launch like this:
 --
 hl.on("hyprland.start", function () 
-  hl.exec_cmd("noctalia")
-  hl.exec_cmd("hyprpm reload -n")
+    hl.exec_cmd("noctalia")
+    hl.exec_cmd("hyprpm reload -n")
 end)
 
 
@@ -139,8 +139,8 @@ hl.config({
         rounding_power = 2,
 
         -- Change transparency of focused and unfocused windows
-        active_opacity   = 1.0,
-        inactive_opacity = 1.0,
+        -- active_opacity   = 1,
+        -- inactive_opacity = 0.85,
 
         shadow = {
             enabled      = false,
@@ -151,7 +151,7 @@ hl.config({
 
         blur = {
             enabled   = true,
-            size      = 5,
+            size      = 7,
             passes    = 3,
             vibrancy  = 0.1696,
             new_optimizations = true,
@@ -294,6 +294,7 @@ hl.bind(mainMod .. " + SHIFT + Q", hl.dsp.exec_cmd("command -v hyprshutdown >/de
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
+hl.bind(mainMod .. " + M", hl.dsp.window.fullscreen({ action = "toggle" }))
 hl.bind(mainMod .. " + code:65", hl.dsp.exec_cmd(ipc .. "panel-toggle launcher"))
 hl.bind(mainMod .. "+S", hl.dsp.exec_cmd(ipc .. "panel-toggle control-center"))
 hl.bind(mainMod .. "+comma", hl.dsp.exec_cmd(ipc .. "settings-toggle"))
